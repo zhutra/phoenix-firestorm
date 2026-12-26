@@ -6,9 +6,7 @@
 
 **This fork** introduces extra lighting controls to help achieve a **neutral** look reminiscent of pre-PBR Second Life, while avoiding the constant _crashes_ of old viewer builds.
 
-<p align="center">
-    <a href="https://github.com/zhutra/phoenix-firestorm/releases/latest"><img alt="Windows" src="https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white" /></a> <a href="https://github.com/zhutra/phoenix-firestorm/releases/latest"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" /></a> <a href="https://github.com/zhutra/phoenix-firestorm/releases/latest"><img alt="Linux" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0" /></a>
-</p>
+<a href="https://github.com/zhutra/phoenix-firestorm/releases/latest"><img alt="Windows" src="https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white" /></a> <a href="https://github.com/zhutra/phoenix-firestorm/releases/latest"><img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" /></a> <a href="https://github.com/zhutra/phoenix-firestorm/releases/latest"><img alt="Linux" src="https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0" /></a>
 
 ## Features
 
@@ -48,12 +46,6 @@ Open from the **AYAstorm** top menu → **AYAstorm Controls**, or press `Alt+C`.
 ## Download
 
 Pre-built binaries are available from [**GitHub Releases**](https://github.com/zhutra/phoenix-firestorm/releases/latest).
-
-| OS | File | How to use |
-|----|------|------|
-| Windows (x64) | `Phoenix-FirestormOS-AYAstorm-release_AVX2-*_Setup.exe` | NSIS installer. Download and run |
-| Linux (x64) | Coming soon | — |
-| macOS | Coming soon | — |
 
 > **For older CPUs without AVX2 (Windows only)**: If you run the AVX2 build above, the installer will show a message before installation begins. Download `Phoenix-FirestormOS-AYAstorm-release_LEGACY-*_Setup.exe` instead. AVX2 is supported on most Intel / AMD CPUs from 2013 onward, so the AVX2 build works for most users.
 
