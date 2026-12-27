@@ -10,7 +10,7 @@
 
 ## Features
 
-### Lighting
+### 🔆 Lighting
 
 Open from the **AYAstorm** top menu → **AYAstorm Controls**, or press `Alt+C`.
 
@@ -23,9 +23,10 @@ Open from the **AYAstorm** top menu → **AYAstorm Controls**, or press `Alt+C`.
 - **Enable normal textures** - If off, bumpiness (normal/bump map) textures are suppressed globally
 - **Enable specular textures** - If off, shininess (specular) textures are suppressed globally
 
-> **Note**: The list above highlights only the settings newly introduced in this release. AYAstorm Controls incorporated many other tuning options, also included. For the full list and details, refer to the [AYAstorm repository](https://github.com/mayatonton/phoenix-firestorm/#ayastorm-controls).
+> [!NOTE]
+> The list above highlights only the settings newly introduced in this release. AYAstorm Controls incorporated many other tuning options, also included. For the full list and details, refer to the [AYAstorm repository](https://github.com/mayatonton/phoenix-firestorm/#ayastorm-controls).
 
-### General
+### ⚙️ General
 
 Open from the **AYAstorm** top menu → **AYAstorm Controls**, or press `Alt+C`.
 
@@ -35,9 +36,10 @@ Open from the **AYAstorm** top menu → **AYAstorm Controls**, or press `Alt+C`.
 
 - **Render reflection probes** - If off, reflection probe prims are hidden from the scene. Does not affect probe-based reflections on other surfaces
 
-> **Note**: The list above highlights only the settings newly introduced in this release. AYAstorm Controls incorporated many other tuning options, also included. For the full list and details, refer to the [AYAstorm repository](https://github.com/mayatonton/phoenix-firestorm/#ayastorm-controls).
+> [!NOTE]
+> The list above highlights only the settings newly introduced in this release. AYAstorm Controls incorporated many other tuning options, also included. For the full list and details, refer to the [AYAstorm repository](https://github.com/mayatonton/phoenix-firestorm/#ayastorm-controls).
 
-### Other
+### 🎮 Other
 
 <img alt="Discord" src="https://github.com/user-attachments/assets/35d76d34-ebfe-4143-ba43-8e4c5adfb92e" />
 
